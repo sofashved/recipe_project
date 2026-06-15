@@ -1,0 +1,10 @@
+target,feature,spearman_r,p_value,significant
+rating,ingredient_count,0.042,0.0,✅
+rating,step_count,0.19,0.0,✅
+rating,has_step_photos,0.287,0.0,✅
+rating,step_photo_count,0.292,0.0,✅
+rating,has_timing,-0.009,0.3762,❌
+rating,intro_word_count,0.334,0.0,✅
+rating,total_word_count,0.276,0.0,✅
+rating,user_photo_count,0.265,0.0,✅
+rating,has_tested_by,0.181,0.0,✅
